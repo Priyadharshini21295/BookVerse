@@ -1,0 +1,229 @@
+{
+  "users": [
+    {
+      "username": "user1",
+      "password": "abc",
+      "email": "user1@gmail.com",
+      "role": "user",
+      "gender": "male",
+      "phone": 9751440745,
+      "address": [
+        {
+          "doorno": "919",
+          "apartment": "RR apartment",
+          "street": "south street",
+          "city": "trichy",
+          "pincode": 621316
+        }
+      ],
+      "id": "101"
+    },
+    {
+      "username": "user2",
+      "password": "123",
+      "email": "user2@gmail.com",
+      "role": "user",
+      "gender": "female",
+      "phone": 9751440735,
+      "address": [
+        {
+          "doorno": "918",
+          "apartment": "Muruga apartment",
+          "street": "tvk street",
+          "city": "chennai",
+          "pincode": 600012
+        }
+      ],
+      "id": "102"
+    },
+    {
+      "username": "user3",
+      "password": "abc123",
+      "email": "user3@gmail.com",
+      "role": "user",
+      "gender": "male",
+      "phone": 9965799302,
+      "address": [
+        {
+          "doorno": "917",
+          "apartment": "anantha apartment",
+          "street": "shanti colony",
+          "city": "chennai",
+          "pincode": 600012
+        }
+      ],
+      "id": "103"
+    },
+    {
+      "username": "admin",
+      "password": "admin",
+      "email": "admin@gmail.com",
+      "role": "admin",
+      "gender": "male",
+      "phone": 9965799301,
+      "address": [
+        {
+          "doorno": "26",
+          "apartment": "Arul apartment",
+          "street": "voc street",
+          "city": "chennai",
+          "pincode": 600012
+        }
+      ],
+      "id": "104"
+    }
+  ],
+  "books": [
+    {
+      "bookId": 1001,
+      "bookName": "Ponniyin Selvan",
+      "author": "Kalki",
+      "imgUrl": "https://m.media-amazon.com/images/I/711rk7WnQGL._SY466_.jpg",
+      "category": "fiction",
+      "genre": "history, drama",
+      "price": 250,
+      "stockCount": 13,
+      "id": "OZsHolkL8wA",
+      "qty": 1
+    },
+    {
+      "bookId": 1002,
+      "bookName": "Atomic Habits",
+      "author": "James Clear",
+      "imgUrl": "https://m.media-amazon.com/images/I/817HaeblezL._SY466_.jpg",
+      "category": "non-fiction",
+      "genre": "self-help",
+      "price": 450,
+      "stockCount": 8,
+      "id": "H3RTzX2Xgp0",
+      "qty": 1
+    },
+    {
+      "bookId": 1003,
+      "bookName": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "imgUrl": "https://m.media-amazon.com/images/I/81q77Q39nEL._SY466_.jpg",
+      "category": "fiction",
+      "genre": "fantasy, magic, adventure",
+      "price": 350,
+      "stockCount": 20,
+      "id": "MbzcpY2t2WU",
+      "qty": 5
+    },
+    {
+      "bookId": 1005,
+      "bookName": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "imgUrl": "https://m.media-amazon.com/images/I/71HJj3XmheL._SY466_.jpg",
+      "category": "non-fiction",
+      "genre": "finance, motivation",
+      "price": 400,
+      "stockCount": 10,
+      "id": "MF83l1D15pQ",
+      "qty": 2
+    },
+    {
+      "bookId": 1006,
+      "bookName": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "imgUrl": "https://m.media-amazon.com/images/I/51j1kEl26TL._SY445_SX342_FMwebp_.jpg",
+      "category": "fiction",
+      "genre": "love, classic",
+      "price": 280,
+      "stockCount": 22,
+      "id": "8TgxxvOGHMM"
+    },
+    {
+      "bookId": 1007,
+      "bookName": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "imgUrl": "https://m.media-amazon.com/images/I/713jIoMO3UL._SY466_.jpg",
+      "category": "non-fiction",
+      "genre": "human evolution",
+      "price": 550,
+      "stockCount": 6,
+      "id": "RjKYkCVy2lk",
+      "qty": 1
+    },
+    {
+      "bookId": 1008,
+      "bookName": "The Power of Now",
+      "author": "Eckhart Tolle",
+      "imgUrl": "https://m.media-amazon.com/images/I/41o7uB3kA8L._SY466_.jpg",
+      "category": "non-fiction",
+      "genre": "mindfulness",
+      "price": 320,
+      "stockCount": 12,
+      "id": "F3hz473lnew",
+      "qty": 2
+    },
+    {
+      "bookId": 1009,
+      "bookName": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "imgUrl": "https://m.media-amazon.com/images/I/512WlnAvYlL._SY445_SX342_FMwebp_.jpg",
+      "category": "fiction",
+      "genre": "adventure",
+      "price": 380,
+      "stockCount": 16,
+      "id": "vVYmcTJKzCA",
+      "qty": 1
+    },
+    {
+      "bookId": 1010,
+      "bookName": "Me Before You",
+      "author": "Jojo Moyes",
+      "imgUrl": "https://m.media-amazon.com/images/I/71dzw8F3B+L._SY466_.jpg",
+      "category": "fiction",
+      "genre": "drama, love",
+      "price": 290,
+      "stockCount": 16,
+      "id": "zYL31pi7Ow4",
+      "qty": 1
+    },
+    {
+      "bookId": 100,
+      "bookName": "Monster hunt",
+      "author": "Tim Warnes",
+      "imgUrl": "",
+      "category": "fiction",
+      "genre": "Fantacy",
+      "price": 300,
+      "stockCount": 6,
+      "id": "Nhfw7d6J-pw"
+    }
+  ],
+  "orders": [
+    {
+      "username": "user1",
+      "purchasedItems": [
+        {
+          "bookId": 1010,
+          "bookName": "Me Before You",
+          "author": "Jojo Moyes",
+          "imgUrl": "https://m.media-amazon.com/images/I/71dzw8F3B+L._SY466_.jpg",
+          "category": "fiction",
+          "genre": "drama, love",
+          "price": 290,
+          "stockCount": 17,
+          "id": "zYL31pi7Ow4",
+          "qty": 1
+        },
+        {
+          "bookId": 1001,
+          "bookName": "Ponniyin Selvan",
+          "author": "Kalki",
+          "imgUrl": "https://m.media-amazon.com/images/I/711rk7WnQGL._SY466_.jpg",
+          "category": "fiction",
+          "genre": "history, drama",
+          "price": 250,
+          "stockCount": 16,
+          "id": "OZsHolkL8wA",
+          "qty": 1
+        }
+      ],
+      "id": "iHnFV1URmHg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
